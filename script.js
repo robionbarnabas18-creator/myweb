@@ -62,7 +62,7 @@ const hideSection = (id) => {
 
 function renderProfile() {
   const name = profile.name || "Nama";
-  document.title = `${name}, portfolio`;
+  document.title = "Portfolio | Bobby";
   text($("wordmark"), name);
   text($("heroName"), name);
   text($("heroIntro"), profile.intro);
